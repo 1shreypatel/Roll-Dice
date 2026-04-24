@@ -1,16 +1,47 @@
-# React + Vite
+Dice Roller React App
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+Ek simple aur elegant Dice Roller application jo React.js ka use karke banayi gayi hai. Isme modern UI ke liye Glassmorphism design aur smooth animations ka istemal kiya gaya hai.
 
-Currently, two official plugins are available:
+✨ Features
+  Random Roll: Har click par ek random number (1-6) generate hota hai.
+  
+  Glassmorphism UI: App mein blurred background aur soft shadows ka use kiya gaya hai jo ise modern look deta hai.
+  
+  Responsive Design: Ye desktop aur mobile dono screens par achhi tarah dikhta hai.
+  
+  Smooth Transitions: Hover effects aur clean typography.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+🛠️ Tech Stack
+  React.js: Frontend framework.
 
-## React Compiler
+CSS3: Custom styling (Flexbox, Backdrop-filter, Animations).
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+Vite: Fast development server aur bundling.
 
-## Expanding the ESLint configuration
+🚀 Getting Started
+  Niche diye gaye steps ko follow karke aap is project ko apne local system par chala sakte hain:
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+1. Clone the repository
+  Bash
+  git clone https://github.com/aapka-username/dice-roller.git
+2. Project folder mein jayein
+  Bash
+  cd dice-roller
+3. Dependencies install karein
+  Bash
+  npm install
+4. Development server start karein
+  Bash
+  npm run dev
+📂 Project Structure
+  Plaintext
+  ├── src/
+  │   ├── Dice/
+  │   │   └── Dice.jsx
+  │   ├── App.jsx
+  │   ├── App.css
+  │   └── main.jsx
+  ├── public/
+  └── package.json
+
+Developed with ❤️ by [Shrey Ptel]
